@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-29T13:47:45Z" name="Suite" finished-at="2026-08-29T13:48:22Z" duration-ms="37386">
+    <groups>
+      <group name="Master">
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@4d0d9fe7]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5f8e8a9d]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5b38c1ec]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+      </group> <!-- Master -->
+      <group name="Regression">
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@4d0d9fe7]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5f8e8a9d]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+        <method signature="TC_001AccountregistrationTest.verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5b38c1ec]" name="verify_account_registration" class="test_Cases.TC_001AccountregistrationTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-08-29T13:47:45Z" name="chrometest" finished-at="2026-08-29T13:47:55Z" duration-ms="10463">
+      <class name="test_Cases.TC_001AccountregistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:test_Cases.TC_001AccountregistrationTest@4d0d9fe7]" started-at="2026-08-29T19:17:45Z" name="setup" finished-at="2026-08-29T19:17:51Z" duration-ms="6145" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@4d0d9fe7]" started-at="2026-08-29T19:17:51Z" name="verify_account_registration" finished-at="2026-08-29T19:17:55Z" duration-ms="3447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@4d0d9fe7]" started-at="2026-08-29T19:17:55Z" name="teardown" finished-at="2026-08-29T19:17:55Z" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test_Cases.TC_001AccountregistrationTest -->
+    </test> <!-- chrometest -->
+    <test started-at="2026-08-29T13:47:57Z" name="edgetest" finished-at="2026-08-29T13:48:11Z" duration-ms="14104">
+      <class name="test_Cases.TC_001AccountregistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5f8e8a9d]" started-at="2026-08-29T19:17:57Z" name="setup" finished-at="2026-08-29T19:18:08Z" duration-ms="10907" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5f8e8a9d]" started-at="2026-08-29T19:18:08Z" name="verify_account_registration" finished-at="2026-08-29T19:18:10Z" duration-ms="2862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5f8e8a9d]" started-at="2026-08-29T19:18:10Z" name="teardown" finished-at="2026-08-29T19:18:11Z" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test_Cases.TC_001AccountregistrationTest -->
+    </test> <!-- edgetest -->
+    <test started-at="2026-08-29T13:48:12Z" name="firefoxtest" finished-at="2026-08-29T13:48:22Z" duration-ms="10163">
+      <class name="test_Cases.TC_001AccountregistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5b38c1ec]" started-at="2026-08-29T19:18:12Z" name="setup" finished-at="2026-08-29T19:18:19Z" duration-ms="7097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5b38c1ec]" started-at="2026-08-29T19:18:19Z" name="verify_account_registration" finished-at="2026-08-29T19:18:21Z" duration-ms="1850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test_Cases.TC_001AccountregistrationTest@5b38c1ec]" started-at="2026-08-29T19:18:21Z" name="teardown" finished-at="2026-08-29T19:18:22Z" duration-ms="1211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test_Cases.TC_001AccountregistrationTest -->
+    </test> <!-- firefoxtest -->
+  </suite> <!-- Suite -->
+</testng-results>
